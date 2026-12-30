@@ -8,7 +8,7 @@ Homebrew tap for OpenScribe.
 brew install --cask streichsbaer/tap/openscribe
 ```
 
-OpenScribe currently requires Apple Silicon and macOS Sequoia or newer.
+OpenScribe supports Apple Silicon and Intel Macs running macOS 14 Sonoma or later.
 
 ## Workflow
 
